@@ -1,14 +1,5 @@
 ### Hello Friend
 
-
-<p align="center">
-  <img src="https://github.com/Oussamazz/Oussamazz/blob/main/animation_devops.gif" alt="devops_gif" />
-</p>
-<p align="center">
-  <img src="https://github.com/Oussamazz/Oussamazz/blob/main/back-dev.gif" alt="back-end-dev_gif" />
-</p>
-
-
 > ### "It's not at all important to get it right the first time. It's vitally important to get it right the last time."
 <p align="center"><img height="180em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oussamazz&theme=calm" alt="TopCodeBeast" align = "center"/></p>
 
